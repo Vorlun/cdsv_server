@@ -1,0 +1,58 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+build/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# prisma
+prisma/dev.db
+prisma/dev.db-journal
+
+# uploads / storage
+secure-storage/
+uploads/
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# cache
+.cache/
+.npm/
+.eslintcache
+
+# typescript
+*.tsbuildinfo
+
+# testing
+coverage/
+
+# docker
+docker-data/
+
+# misc
+*.pem
+*.key
+*.crt
